@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Termwork8", "Termwork8\Termwork8.csproj", "{8196B78E-DE7B-4E6F-8C12-5F522E3C6A41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8196B78E-DE7B-4E6F-8C12-5F522E3C6A41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8196B78E-DE7B-4E6F-8C12-5F522E3C6A41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8196B78E-DE7B-4E6F-8C12-5F522E3C6A41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8196B78E-DE7B-4E6F-8C12-5F522E3C6A41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
